@@ -1,15 +1,16 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #FFFCEF;
   padding: 30px;
 }
 
 h2 {
   text-align: center;
+  color: #659BB9;
 }
 
 form {
-  background-color: #ffffff;
+  background-color:#ffffff;
   padding: 20px;
   border-radius: 10px;
   width: 350px;
@@ -20,30 +21,38 @@ form {
 label {
   display: block;
   margin-top: 10px;
+  color: #659BB9;
+  font-weight: bold;
 }
 
 input, textarea {
   width: 100%;
   padding: 8px;
   margin-top: 5px;
-  border: 1px solid #ccc;
+  border: 1px solid #659BB9;
   border-radius: 5px;
+  background-color:#FFFCEF;
 }
 
 button {
   margin-top: 15px;
   width: 100%;
   padding: 10px;
-  background-color: #4C201B;
-  color: white;
+  background-color: #659BB9;
+  color:#FFFCEF;
   border: none;
   border-radius: 5px;
   cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #5b8aa5; 
 }
 
 #char-count {
   font-size: 12px;
-  color: gray;
+  color: #659BB9;
 }
 
 #feedback-display {
@@ -56,7 +65,8 @@ button {
 }
 
 .feedback-entry {
-  border-top: 1px solid #ddd;
+  border-top: 1px solid #659BB9;
   margin-top: 10px;
   padding-top: 10px;
+  color: #659BB9;
 }
